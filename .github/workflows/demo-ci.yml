@@ -1,0 +1,10 @@
+name: Intentional CI Failure
+on: [push]
+jobs:
+  fail-job:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Fail step
+        run: |
+          echo "CI error: intentional demo failure"
+          exit 1
